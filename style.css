@@ -1,0 +1,112 @@
+body{
+    margin:0;
+    padding:20px;
+
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    background:url("fondo.jpg");
+    background-size:cover;
+    background-position:center;
+
+    font-family:Georgia, serif;
+}
+
+#musicaBtn{
+    margin-bottom:15px;
+}
+
+.libro{
+
+    width:90%;
+    max-width:850px;
+
+    min-height:500px;
+
+    background:#f7eed2;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    border:8px solid #c8a96b;
+
+    box-shadow:0 0 30px rgba(0,0,0,.4);
+}
+
+.pagina{
+    display:none;
+}
+
+.activa{
+    display:block;
+    animation:aparecer .7s;
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateX(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+h1,h2,h3{
+    text-align:center;
+    color:#5c3d1f;
+}
+
+p{
+    line-height:1.9;
+    font-size:18px;
+    color:#3e2a14;
+}
+
+.subtitulo{
+    text-align:center;
+    font-style:italic;
+}
+
+.controles{
+    margin-top:20px;
+}
+
+button{
+
+    background:#8b5e34;
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+@media(max-width:600px){
+
+.libro{
+    padding:20px;
+}
+
+p{
+    font-size:16px;
+}
+
+}
